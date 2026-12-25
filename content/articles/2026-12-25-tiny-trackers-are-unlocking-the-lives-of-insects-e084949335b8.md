@@ -1,0 +1,10 @@
+---
+category: publication
+date: '2026-12-25T10:00:00Z'
+slug: 2026-12-25-tiny-trackers-are-unlocking-the-lives-of-insects-e084949335b8
+source: MIT Technology Review AI
+title: Tiny trackers are unlocking the lives of insects
+url: https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+---
+
+In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching...
